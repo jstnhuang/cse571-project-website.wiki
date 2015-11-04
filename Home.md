@@ -12,3 +12,6 @@ Because the robot already has a solution for localization, the applications for 
 - Detecting anomalous locations (the robot is taken outdoors or is covered)
 - Rough localization when the robot is turned on
 - Providing user-friendly pose suggestions when the robot is mislocalized
+
+## Links
+- [Related work](https://github.com/jstnhuang/cse571-project-website/wiki/Related-work)
