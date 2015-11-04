@@ -1,6 +1,8 @@
 # Week 1
 
 ## Visual vocabulary matching
+The goal is to build a simple bag of words representation of images.
+
 The image below shows a vocabulary of 100 words, trained from 3908 images from 4 deliveries at the Aloft Cupertino. Each row represents a word, and there are 100 image patches shown for each word, representing examples of that word. The patches are sorted in order of closeness to the central word.
 
 ![Vocabulary with 100 words](https://cloud.githubusercontent.com/assets/1175286/10931084/53968aa8-8279-11e5-8847-b4da33d06a73.png)
