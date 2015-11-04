@@ -55,6 +55,8 @@ The image below shows a visualization of 300 words from a vocabulary of 10,000 w
 [Nister 2006](http://www-inst.eecs.berkeley.edu/~cs294-6/fa06/papers/nister_stewenius_cvpr2006.pdf) showed that having a very large vocabulary (e.g., 1M words) improved performance more than other factors. They also use a hierarchical k-means algorithm to do clustering.
 
 ## Reading: Nister 2006
+[Scalable Recognition with a Vocabulary Tree](http://www-inst.eecs.berkeley.edu/~cs294-6/fa06/papers/nister_stewenius_cvpr2006.pdf)
+
 This paper presents a method for indexing a vocabulary and a database. Currently, our unoptimized implementation of the database is slow to train, even at a relatively small scale, and it's worthwhile looking at alternative methods before the implementation gets too mature.
 
 The method is to do a hierarchical k-means clustering. Instead of clustering a large group of descriptors into 10,000 words directly, it will cluster the descriptors into 10 sub-clusters. Then, for each sub-cluster, it will cluster the descriptors again into sub-sub-clusters, and so on.
@@ -68,6 +70,8 @@ They note that their implementation was much more efficient than Sivic et al. It
 I'm concerned about the hierarchical method, especially at the top level of the tree. If the entire dataset is clustered into 10 centers initially, I'm not sure if those clusters will really turn out to be meaningful. And if you go down the wrong path at the beginning, then you will not find a good match.
 
 ## Reading: Sunderhauf 2015
+[Place Recognition with ConvNet Landmarks: Viewpoint-Robust, Condition-Robust, Training-Free](http://www.roboticsproceedings.org/rss11/p22.pdf)
+
 This paper was suggested by Dieter. In this paper, they build on their [previous work](http://arxiv.org/pdf/1501.04158.pdf), showing that the 3rd layer of an off-the-shelf CNN trained on ImageNet provide good features for place recognition.
 
 Their system involves the following steps:
