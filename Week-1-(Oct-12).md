@@ -1,6 +1,11 @@
 # Week 1
 
 ## Visual vocabulary matching
+The image below shows a vocabulary of 100 words, trained from 3908 images from 4 deliveries at the Aloft Cupertino. Each row represents a word, and there are 100 image patches shown for each word, representing examples of that word. The patches are sorted in order of closeness to the central word.
+
+![Vocabulary with 100 words](https://cloud.githubusercontent.com/assets/1175286/10931084/53968aa8-8279-11e5-8847-b4da33d06a73.png)
+
+There were 640K descriptors found in those images, so 100 words is probably far too little. Many rows have patches that seem like they don't belong, suggesting that we need more words. I tried finding the vocabulary of a single image and it does seem like having more words increases the cohesiveness of the clusters. We will want to choose the number of words to optimize classification performance later on.
 
 ## Reading: Sivic 2009
 [Efficient visual search of videos cast as text retrieval](http://www.di.ens.fr/~josef/publications/sivic09a.pdf)
