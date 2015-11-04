@@ -17,3 +17,7 @@ The goal is to gain more insight into how well database matching is working:
 - What's the bag of words for each image? Can we visualize the lookup?
 - What happens when we search for a view on the upper floors (where the floors are identical)
 - Where are localization errors actually occurring? Can we test the system against data from actual mislocalizations?
+
+## Reading: Cummins 2008
+
+[FAB-MAP: Probabilistic Localization and Mapping in the Space of Appearance](http://www.robots.ox.ac.uk/~mjc/Papers/IJRR_2008_FabMap.pdf)
