@@ -52,7 +52,7 @@ The image below shows a visualization of 300 words from a vocabulary of 10,000 w
 
 ![image](https://cloud.githubusercontent.com/assets/1175286/10931320/3c93d548-827b-11e5-9410-52cce8235091.png)
 
-[Nister 2006]((http://www-inst.eecs.berkeley.edu/~cs294-6/fa06/papers/nister_stewenius_cvpr2006.pdf) showed that having a very large vocabulary (e.g., 1M words) improved performance more than other factors. They also use a hierarchical k-means algorithm to do clustering.
+[Nister 2006](http://www-inst.eecs.berkeley.edu/~cs294-6/fa06/papers/nister_stewenius_cvpr2006.pdf) showed that having a very large vocabulary (e.g., 1M words) improved performance more than other factors. They also use a hierarchical k-means algorithm to do clustering.
 
 ## Reading: Nister 2006
 This paper presents a method for indexing a vocabulary and a database. Currently, our unoptimized implementation of the database is slow to train, even at a relatively small scale, and it's worthwhile looking at alternative methods before the implementation gets too mature.
