@@ -17,6 +17,7 @@ Because the robot already has a solution for localization, the applications for 
 - Week 1
 - Week 2
 - Week 3
+- Week 4
 
 ### Nov 20 milestone
 The goal for the November 20 milestone is to demonstrate the feasibility of a visual localization system that takes the robot's previous position into account, as well as the visual information. I also want to show a demonstration of one of the applications for the system, such as mislocalization detection. We have recordings where the robot became mislocalized, and so it would be interesting to see if our system could help the robot recover.
