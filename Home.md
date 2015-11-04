@@ -14,7 +14,7 @@ Because the robot already has a solution for localization, the applications for 
 - Providing user-friendly pose suggestions when the robot is mislocalized
 
 ## Project updates and milestones
-- Week 1
+- [Week 1 (Oct 12)](https://github.com/jstnhuang/cse571-project-website/wiki/Week-1-(Oct-12))
 - Week 2
 - Week 3
 - Week 4
