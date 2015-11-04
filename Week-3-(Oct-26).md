@@ -72,7 +72,7 @@ This paper was suggested by Dieter. In this paper, they build on their [previous
 
 Their system involves the following steps:
 
-1. Extract subsets of the image (aka landmarks) based on likelihood of being a useful object ((Edge Boxes)[http://research.microsoft.com/en-us/um/people/larryz/ZitnickDollarECCV14edgeBoxes.pdf])
+1. Extract subsets of the image (aka landmarks) based on likelihood of being a useful object ([Edge Boxes](http://research.microsoft.com/en-us/um/people/larryz/ZitnickDollarECCV14edgeBoxes.pdf))
 1. Extract 3rd layer ConvNet features from each landmark
 1. Use random projections to reduce the dimensionality (optional)
 1. Find matches in the database based on cosine similarity
