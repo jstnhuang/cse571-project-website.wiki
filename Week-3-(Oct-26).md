@@ -1,9 +1,11 @@
 # Week 3
 
 ## Evaluation
-The goal is to run an experiment to evaluate how well the image matching system will work. First, we will build a small database of images from previous deliveries. Then, from a separate set of deliveries, we will sample images and compute the most likely locations, based on image matching.
+The goal is to build an experimentation system to evaluate how well the image matching system will work. First, we will build a small database of images from previous deliveries. Then, from a separate set of deliveries, we will sample images and compute the most likely locations, based on image matching.
 
 Because the system will most likely be integrated using MCL, we will evaluate the system based on the closest match in the top K results. This assumes that if one of the results is close, we can localize the robot successfully using other means. Using just the top result is a special case, K=1.
+
+This is still a small-scale experiment.
 
 ### Results
 In this first experiment, I took a bag file of a delivery, and had the system estimate the top 5 poses for each image from the forward camera. The estimates were then compared to the pose from the bag file. I computed both the mean error and the min error from the 5 poses. The min error could be useful in the context of a particle filter.
