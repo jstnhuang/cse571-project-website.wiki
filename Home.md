@@ -15,7 +15,7 @@ Because the robot already has a solution for localization, the applications for 
 
 ## Project updates and milestones
 - [Week 1 (Oct 12)](https://github.com/jstnhuang/cse571-project-website/wiki/Week-1-(Oct-12))
-- Week 2
+- [Week 2 (Oct 19)](https://github.com/jstnhuang/cse571-project-website/wiki/Week-2-(Oct-19))
 - Week 3
 - Week 4
 
