@@ -22,7 +22,7 @@ With the visual vocabulary from 1-2 weeks again, we get:
 - Average position error of the top result: 1.46 meters
 - Average position error of the best result out of the top 5: 0.729.
 
-An image of the fc6 performance on a test delivery file is shown below:
+An image of the fc6 performance on a test delivery file is shown below. The red spike on the right is due to a bug with the test data extraction - the elevator pose is in the wrong frame.
 ![image](https://cloud.githubusercontent.com/assets/1175286/11017043/bf7c5e34-8547-11e5-8e59-cf7630c19433.png)
 
 ## More insight into database matching
