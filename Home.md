@@ -4,7 +4,7 @@ Team members: Justin Huang
 
 ## Project description
 
-This project is about using vision to mitigate mislocalizations on the Savioke Relay robot in hotels and other indoor environments. I am interested in both tracking the robot's location over time, and globally localizing the robot when needed (the "kidnapped robot" problem). My initial investigation focuses on place recognition with visual bag of words techniques.
+This project is about using vision to mitigate mislocalizations on the Savioke Relay robot in hotels and other indoor environments. I am interested in both tracking the robot's location over time, and globally localizing the robot when needed (the "kidnapped robot" problem). My initial investigation focused on place recognition with visual bag of words techniques, but now I am focusing on using features from a convolutional neural network to represent the images.
 
 Because the robot already has a system for localization, the applications for this system would include:
 
